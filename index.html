@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year: launch the midnight fireworks</title>
+<meta name="description" content="Ten rockets to midnight. Tap when each one is inside the ring and light up the sky.">
+<meta property="og:title" content="Happy New Year! Can you beat my fireworks?">
+<meta property="og:description" content="Ten rockets to midnight. Tap when each one is inside the ring. Takes under a minute.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#070a1e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎆</text></svg>">
+</head>
+<body>
+<div id="load">Setting up the fireworks…</div>
+<canvas id="c" aria-label="Midnight fireworks over a beachfront city. Tap when the rocket is inside the ring"></canvas>
+<div class="layer" id="intro"><h1>Happy New&nbsp;Year <span>2027</span></h1><div id="clock"></div></div>
+<div class="layer" id="how"><p id="dare"></p><p>Tap when the rocket is inside the ring. You have 10 rockets to midnight.</p><button id="play" type="button">Play</button></div>
+<div class="layer" id="hud"><div id="num">10</div><div id="line"><div id="score" aria-live="polite">0</div><div id="goal"></div></div><div id="pop"><span id="popa"></span> <span id="popb"></span></div></div>
+<div class="layer" id="hint">Tap when the rocket is inside the ring</div>
+<section class="layer" id="card" aria-label="Your result">
+  <p id="credit">Happy New Year, brought to you by <strong>Planet 09 AI</strong></p>
+  <div class="result"><div id="final">0</div><span><b>points</b><span id="verdict"></span></span></div>
+  <form onsubmit="return false">
+    <input id="name" maxlength="18" placeholder="Your name" aria-label="Your name" autocomplete="given-name" enterkeyhint="done" autocapitalize="words" spellcheck="false">
+    <p id="dareyou">Challenge a friend</p>
+    <a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/">WhatsApp</a>
+    <button type="button" id="share"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.5M7.5 7.5 12 3l4.5 4.5M5 12v7.5h14V12"/></svg>Share</button>
+    <div id="more" hidden><a class="btn" id="fb" target="_blank" rel="noopener" href="https://www.facebook.com/">Facebook</a><a class="btn" id="tg" target="_blank" rel="noopener" href="https://t.me/">Telegram</a><a class="btn" id="tw" target="_blank" rel="noopener" href="https://x.com/">X</a><button type="button" id="copy">Copy link</button></div>
+    <button type="button" id="again">Play again</button>
+    <button type="button" id="photo">Save picture</button>
+  </form>
+  <div id="note" role="status"></div>
+</section>
+<button id="mute" type="button" aria-pressed="false">Sound on</button>
+<div id="nogl"><h1>Happy New Year</h1><p>This browser can't show 3D. Try opening the page in Chrome or Safari.</p></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
